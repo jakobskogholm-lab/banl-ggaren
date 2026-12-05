@@ -1,0 +1,25 @@
+# Orange bana – regler som prototypen använder (egen tolkning av SOF:s riktlinjer)
+niva: orange
+moment: [K1-K10, K11, K12, V2, V3]   # grovorientering mot tydlig uppfångare, tydlig kurvbild
+banlangd_m: { min: 2700, mal: 3000, max: 3300 }
+antal_kontroller: { min: 9, max: 11 }
+stracka_m: { min: 150, max: 600 }
+kontrollplatser:
+  terrang: [stor sten, kulle, grop, röse, ruin, stenbrott, särpräglat träd, brunn, vattenhål, speciellt terrängföremål]
+  ledstang: [stigkorsning]
+tydlighet:
+  inget_likadant_foremal_inom_m: 50
+  ej_i: [grönt 408-410, sankmark, förbjudet område]
+  ej_sma_stenar: true
+uppfangare:                     # bakom kontrollen sett från förra kontrollen
+  typer: [stig, väg, bäck, dike, staket, kant mot öppen mark, myrkant, vattenkant, stup]
+  max_avstand_m: 120
+  sektor_grader: 70             # ±35°
+  min_tackning: 0.7             # andel strålar i sektorn som träffar
+inlasningspunkt_max_m_fore: 200
+vagval:
+  alternativ_max_langsammare: 0.15   # +15 %
+  korridor_m: 40
+min_avstand_mellan_kontroller_m: 60
+min_vinkel_grader: 35
+mal_avstand_fran_sista_m: { min: 100, max: 400 }

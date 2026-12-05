@@ -1,0 +1,10 @@
+# Kartor och genererade filer
+*.ocd
+*.omap
+*.xmap
+*.pkl
+*.png
+*.jpg
+*.xml
+__pycache__/
+.venv/
