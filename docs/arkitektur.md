@@ -16,8 +16,9 @@ Vanlig kod sköter geometrin (karta, löpbarhet, rutter, mått). Reglerna ligger
 
 ## Nästa steg
 
-1. Gör `prototyp/` till ett paket utan hårdkodade fönster och sökvägar.
-2. Läs reglerna från `regler/*.yaml`.
+1. ~~Gör prototypen till ett paket utan hårdkodade fönster och sökvägar.~~ Klart i 0.1.
+2. ~~Läs reglerna från `regler/*.yaml`.~~ Klart i 0.1.
+2b. Snabba upp avståndsberäkningen för terrängnivåer (orange tar 5–8 min).
 3. Räkna stigning från höjdkurvorna och använd den i löpbarheten.
 4. Vikta vägval tyngre för orange och svårare nivåer.
 5. Lägg till gul, violett, blå och svart nivå.

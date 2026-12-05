@@ -8,3 +8,5 @@
 *.xml
 __pycache__/
 .venv/
+.cache/
+resultat/
