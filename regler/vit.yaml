@@ -1,16 +1,15 @@
-# Vit bana – regler som prototypen använder (egen tolkning av SOF:s riktlinjer)
+# Vit bana – egen tolkning av SOF:s riktlinjer (ledstångsorientering).
+# Ändra värdena här; koden läser filen vid varje körning.
 niva: vit
-moment: [K1, K2, K3, V1]        # ledstångsorientering, enkla vägval
-banlangd_m: { min: 1800, mal: 2000, max: 2200 }   # fågelväg
+typ: ledstang                   # kontroller och vägar längs stigar/vägar
+moment: [K1, K2, K3, V1]
+standardlangd_m: 2000           # fågelväg; används om ingen längd anges
+banlangd_m: { min: 1800, mal: 2000, max: 2200 }
 antal_kontroller: { min: 8, max: 10 }
-stracka_m: { min: 110, max: 380 }                  # fågelväg
-kontrollplatser: [stigkorsning, stigförgrening, väg-/stigkorsning]
-ledstang: [väg, stig]
+stracka_m: { min: 110, max: 380 }
 max_valsituationer_per_stracka: 3
 max_omvag: 1.8                  # stigväg / fågelväg
 min_avstand_mellan_kontroller_m: 60
 min_vinkel_grader: 40           # undvik hundben
-mal_inom_m_fran_start: 200
-undvik:
-  - samma stig på flera sträckor
-  - stora bilvägar som kontrollplats
+mal_fran_sista_m: { min: 60, max: 380 }
+start_mal_max_fran_stig_m: 40   # start och mål måste ligga vid stig/väg
